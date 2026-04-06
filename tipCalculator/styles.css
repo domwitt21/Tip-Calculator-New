@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-family: 'Outfit', Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+.header-container {
+    position: relative;
+    text-align: center;
+    background-color: rgba(0, 107, 11, 0.468);
+    padding: 15px;
+    border-radius: 0 0 30px 30px;
+    margin: 0 0 25px 0;
+    width: 100vw;
+    color: white;
+    box-shadow: inset 1px 1px 9px 1px rgba(0, 0, 0, 0.564);
+}
+
+.header-container button.theme-btn--active {
+    padding: 5px 25px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: inset 1px 1px 9px 1px black;
+    text-align: center;
+}
+
+.header-container button.theme-btn--active:hover {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.theme-btn__icon {
+    position: relative;
+    left: -10px;
+    border-radius: 35px;
+    box-shadow: inset 1px 1px 9px 1px rgba(0, 0, 0, 0.699);
+    /* width: 50vw; */
+    background-color: rgba(255, 0, 0, 0.367);
+    padding: 10px;
+}
+
+.input-sec-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+    height: 60vh;
+    background-color: rgba(255, 0, 0, 0.36);
+    border-radius: 50px 50px / 50% 5%;
+    width: 90vw;
+    box-shadow: inset 1px 1px 9px 1px rgba(0, 0, 0, 0.362);
+}
+
+.input-container > input {
+    border-radius: 25px;
+    width: 70vw;
+    text-align: center;
+    outline: none;
+    padding: 15px;
+    font-size: 22px;
+    border: none;
+    box-shadow: inset 1px 1px 9px 1px black;
+}
+
+.input-container > input:active {
+    outline: none;
+}
+
+.btn-container {
+    margin: 15px 0 0 0;
+}
+
+.btn-container button {
+    margin: 8px;
+    border-radius: 30px;
+    padding: 15px 35px;
+    font-size: 16px;
+    border-style: hidden;
+    box-shadow: inset 1px 1px 9px 1px rgba(0, 0, 0, 0.54);
+}
+
+.btn:hover {
+    background-color: rgba(0, 0, 0, 0.215);
+    border-style: hidden;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+@media screen and (min-width: 800px) {
+    .input-sec-container {
+        width: 50vw;
+    }
+    .input-container > input {
+        width: 40vw;
+    }
+    .btn-container button {
+        margin: 4px;
+    }
+}
+
+@media screen and (min-width: 1100px) {
+    .input-sec-container {
+        width: 40vw;
+    }
+    .input-container > input {
+        width: 30vw;
+    }
+    .btn-container button {
+        margin: 3px;
+    }
+}
